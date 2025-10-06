@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tedbirler - Compar Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="glassmorphic-nav fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold gradient-text font-['Poppins']">
+                        Compar Academy
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="kurslar.html" class="text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Kurslar</a>
+                    <a href="tedbirler.html" class="text-green-600 font-semibold">Tedbirler</a>
+                    <a href="elaqe.html" class="text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Əlaqə</a>
+                    <a href="sertifikat.html" class="text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Sertifikat</a>
+                    
+                    <!-- Social Icons -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-icon text-gray-600 hover:text-green-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon text-gray-600 hover:text-blue-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon text-gray-600 hover:text-pink-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-green-600 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 h-full w-64 glassmorphic z-40 md:hidden">
+            <div class="p-6 pt-20">
+                <a href="kurslar.html" class="block py-3 text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Kurslar</a>
+                <a href="tedbirler.html" class="block py-3 text-green-600 font-semibold">Tedbirler</a>
+                <a href="elaqe.html" class="block py-3 text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Əlaqə</a>
+                <a href="sertifikat.html" class="block py-3 text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Sertifikat</a>
+                
+                <div class="mt-8 flex space-x-4">
+                    <a href="#" class="social-icon text-gray-600 hover:text-green-600">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-icon text-gray-600 hover:text-blue-600">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-icon text-gray-600 hover:text-pink-600">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="pt-32 pb-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="mb-8 reveal">
+                <svg class="w-16 h-16 mx-auto mb-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                </svg>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 gradient-text font-['Poppins']">
+                    Gələcək Tədbirlər
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-4xl mx-auto">
+                    Texnologiya dünyasındakı son yeniliklərdən xəbərdar olun. 
+                    Peşəkar tədbirlərimizə qoşulun və biliklərinizi artırın.
+                </p>
+            </div>
+            
+            <!-- Stats -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-4xl mx-auto reveal stagger-delay-1">
+                <div class="glassmorphic rounded-xl p-6 text-center">
+                    <div class="text-3xl font-bold text-green-600 mb-2">12+</div>
+                    <div class="text-gray-600">Tədbir</div>
+                </div>
+                <div class="glassmorphic rounded-xl p-6 text-center">
+                    <div class="text-3xl font-bold text-blue-600 mb-2">4</div>
+                    <div class="text-gray-600">Kateqoriya</div>
+                </div>
+                <div class="glassmorphic rounded-xl p-6 text-center">
+                    <div class="text-3xl font-bold text-purple-600 mb-2">500+</div>
+                    <div class="text-gray-600">İştirakçı</div>
+                </div>
+                <div class="glassmorphic rounded-xl p-6 text-center">
+                    <div class="text-3xl font-bold text-orange-600 mb-2">95%</div>
+                    <div class="text-gray-600">Məmnuniyyət</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-3xl font-bold mb-4 gradient-text font-['Poppins']">
+                    Tədbir Kateqoriyaları
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Maraqlandığınız tədbir növünü seçin və ya hamısına baxın
+                </p>
+            </div>
+            
+            <div class="filter-buttons flex flex-wrap justify-center gap-4 mb-12 reveal stagger-delay-1">
+                <button class="filter-btn glassmorphic px-6 py-3 rounded-xl font-semibold active" data-filter="all">
+                    Bütün Tədbirlər
+                </button>
+                <button class="filter-btn glassmorphic px-6 py-3 rounded-xl font-semibold" data-filter="webinar">
+                    Webinar
+                </button>
+                <button class="filter-btn glassmorphic px-6 py-3 rounded-xl font-semibold" data-filter="workshop">
+                    Workshop
+                </button>
+                <button class="filter-btn glassmorphic px-6 py-3 rounded-xl font-semibold" data-filter="hackathon">
+                    Hackathon
+                </button>
+                <button class="filter-btn glassmorphic px-6 py-3 rounded-xl font-semibold" data-filter="networking">
+                    Networking
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Grid -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="event-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Event 1 -->
+                <div class="event-card glassmorphic rounded-2xl overflow-hidden reveal stagger-delay-1" data-type="webinar">
+                    <div class="relative">
+                        <img src="resources/event-1.jpg" alt="React Mastery Webinar" class="w-full h-48 object-cover">
+                        <div class="event-type-badge type-webinar">Webinar</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-3">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>15 Oktyabr 2025</span>
+                            <span>•</span>
+                            <span>19:00 - 20:30</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">React Mastery: Advanced Patterns</h3>
+                        <p class="text-gray-600 mb-4">React-in qabaqcıl patternlərini və best practice'lərini öyrənin. Performance optimization və architecture design mövzuları.</p>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="resources/teacher-1-new.jpg" alt="Rəşid Məmmədov" class="w-8 h-8 rounded-full object-cover">
+                            <span class="text-sm text-gray-700">Rəşid Məmmədov</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-green-600 font-semibold">Pulsuz</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg text-white font-semibold text-sm">
+                                Qeydiyyatdan Keç
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Event 2 -->
+                <div class="event-card glassmorphic rounded-2xl overflow-hidden reveal stagger-delay-2" data-type="workshop">
+                    <div class="relative">
+                        <img src="resources/event-2.jpg" alt="Fullstack Workshop" class="w-full h-48 object-cover">
+                        <div class="event-type-badge type-workshop">Workshop</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-3">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>22-23 Oktyabr 2025</span>
+                            <span>•</span>
+                            <span>10:00 - 16:00</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Fullstack Development Workshop</h3>
+                        <p class="text-gray-600 mb-4">2 günlük intensiv workshop'da React və Node.js istifadə edərək fullstack tətbiq yaradın. Hands-on təcrübə.</p>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="resources/teacher-2-new.jpg" alt="Nigar Həsənova" class="w-8 h-8 rounded-full object-cover">
+                            <span class="text-sm text-gray-700">Nigar Həsənova</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-orange-600 font-semibold">₼150</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg text-white font-semibold text-sm">
+                                Qeydiyyatdan Keç
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Event 3 -->
+                <div class="event-card glassmorphic rounded-2xl overflow-hidden reveal stagger-delay-3" data-type="hackathon">
+                    <div class="relative">
+                        <img src="resources/event-3.jpg" alt="AI Hackathon" class="w-full h-48 object-cover">
+                        <div class="event-type-badge type-hackathon">Hackathon</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-3">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>5-6 Noyabr 2025</span>
+                            <span>•</span>
+                            <span>48 saat</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">AI Innovation Hackathon</h3>
+                        <p class="text-gray-600 mb-4">48 saatlıq intensiv hackathon'da AI texnologiyalarından istifadə edərək innovativ layihələr yaradın. $5000 mükafat fondu.</p>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="resources/teacher-3-new.jpg" alt="Elçin Əliyev" class="w-8 h-8 rounded-full object-cover">
+                            <span class="text-sm text-gray-700">Elçin Əliyev</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-green-600 font-semibold">Pulsuz</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg text-white font-semibold text-sm">
+                                Qeydiyyatdan Keç
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Event 4 -->
+                <div class="event-card glassmorphic rounded-2xl overflow-hidden reveal stagger-delay-4" data-type="networking">
+                    <div class="relative">
+                        <img src="resources/student-1.jpg" alt="Tech Networking" class="w-full h-48 object-cover">
+                        <div class="event-type-badge type-networking">Networking</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-3">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>29 Oktyabr 2025</span>
+                            <span>•</span>
+                            <span>18:00 - 21:00</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Tech Professionals Networking</h3>
+                        <p class="text-gray-600 mb-4">Texnologiya mütəxəssisləri ilə tanış olun, təcrübə paylaşın və yeni karyera imkanları kəşf edin. Snacks və içkilər təmin olunur.</p>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="resources/teacher-4.jpg" alt="Aynur Qasımova" class="w-8 h-8 rounded-full object-cover">
+                            <span class="text-sm text-gray-700">Aynur Qasımova</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-green-600 font-semibold">Pulsuz</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg text-white font-semibold text-sm">
+                                Qeydiyyatdan Keç
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Event 5 -->
+                <div class="event-card glassmorphic rounded-2xl overflow-hidden reveal stagger-delay-5" data-type="webinar">
+                    <div class="relative">
+                        <img src="resources/course-node.jpg" alt="Node.js Webinar" class="w-full h-48 object-cover">
+                        <div class="event-type-badge type-webinar">Webinar</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-3">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>12 Noyabr 2025</span>
+                            <span>•</span>
+                            <span>19:00 - 20:00</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Node.js Performance Optimization</h3>
+                        <p class="text-gray-600 mb-4">Node.js tətbiqlərinizin performansını artırmağın yollarını öyrənin. Scaling, caching və optimization texnikaları.</p>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="resources/teacher-2-new.jpg" alt="Nigar Həsənova" class="w-8 h-8 rounded-full object-cover">
+                            <span class="text-sm text-gray-700">Nigar Həsənova</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-green-600 font-semibold">Pulsuz</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg text-white font-semibold text-sm">
+                                Qeydiyyatdan Keç
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Event 6 -->
+                <div class="event-card glassmorphic rounded-2xl overflow-hidden reveal stagger-delay-6" data-type="workshop">
+                    <div class="relative">
+                        <img src="resources/course-database.jpg" alt="Database Workshop" class="w-full h-48 object-cover">
+                        <div class="event-type-badge type-workshop">Workshop</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 text-sm text-gray-500 mb-3">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>18 Noyabr 2025</span>
+                            <span>•</span>
+                            <span>10:00 - 15:00</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Database Design Workshop</h3>
+                        <p class="text-gray-600 mb-4">MongoDB və SQL databaselərin dizaynı və optimization'u. Real dünya nümunələri və best practice'lər.</p>
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="resources/teacher-3-new.jpg" alt="Elçin Əliyev" class="w-8 h-8 rounded-full object-cover">
+                            <span class="text-sm text-gray-700">Elçin Əliyev</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-orange-600 font-semibold">₼120</span>
+                            <button class="btn-primary px-4 py-2 rounded-lg text-white font-semibold text-sm">
+                                Qeydiyyatdan Keç
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="text-center mt-12 reveal">
+                <button class="glassmorphic px-8 py-4 rounded-xl text-gray-700 font-semibold text-lg hover:bg-white hover:bg-opacity-40 transition-all duration-300 inline-flex items-center">
+                    Daha Çox Tədbir
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-50 to-green-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="glassmorphic rounded-2xl p-12 reveal">
+                <h2 class="text-4xl font-bold mb-6 gradient-text font-['Poppins']">
+                    Tədbir Xəbərlərinə Abunə Olun
+                </h2>
+                <p class="text-xl text-gray-600 mb-8">
+                    Yeni tədbirlərdən ilk siz xəbərdar olun. Endirimlər və eksklüziv imkanlar üçün abunə olun.
+                </p>
+                
+                <form class="max-w-md mx-auto mb-6">
+                    <div class="flex gap-4">
+                        <input type="email" placeholder="Email ünvanınız" class="flex-1 px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-green-500">
+                        <button type="submit" class="btn-primary px-6 py-3 rounded-xl text-white font-semibold">
+                            Abunə Ol
+                        </button>
+                    </div>
+                </form>
+                
+                <p class="text-sm text-gray-500">
+                    Spam göndərmirik! İstənilən vaxt abunəlikdən çıxa bilərsiniz.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Highlights -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-50 to-blue-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text font-['Poppins']">
+                    Tədbir Anları
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Keçmiş tədbirlərimizdən görüntülər və iştirakçı fikirləri
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <img src="resources/tech-conference.jpg" alt="Tech Conference" class="w-full h-96 object-cover rounded-2xl shadow-2xl">
+                </div>
+                
+                <div class="reveal stagger-delay-1">
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">Professional Tədbirlər</h3>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Sənaye ekspertlərinin iştirak etdiyi konfranslar, workshoplar və 
+                        networking tədbirləri ilə texnologiya dünyasının bir parçası olun.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="text-center glassmorphic rounded-xl p-4">
+                            <div class="text-3xl font-bold text-green-600 mb-2">50+</div>
+                            <div class="text-sm text-gray-600">Sənaye Eksperti</div>
+                        </div>
+                        <div class="text-center glassmorphic rounded-xl p-4">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">100+</div>
+                            <div class="text-sm text-gray-600">Tədbir</div>
+                        </div>
+                        <div class="text-center glassmorphic rounded-xl p-4">
+                            <div class="text-3xl font-bold text-purple-600 mb-2">2000+</div>
+                            <div class="text-sm text-gray-600">İştirakçı</div>
+                        </div>
+                        <div class="text-center glassmorphic rounded-xl p-4">
+                            <div class="text-3xl font-bold text-orange-600 mb-2">95%</div>
+                            <div class="text-sm text-gray-600">Məmnuniyyət</div>
+                        </div>
+                    </div>
+                    
+                    <blockquote class="text-lg italic text-gray-600 border-l-4 border-green-500 pl-4">
+                        "Compar Academy-nin tədbirləri mənim karyeramda dönüş nöqtəsi oldu. 
+                        Burada tanış olduğum insanlarla birlikdə öz startup'ımı qurdum."
+                        <footer class="text-sm mt-2 not-italic">— Günay İsmayılova, TechFlow Founder</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="mb-8">
+                    <h3 class="text-2xl font-bold mb-4 gradient-text font-['Poppins']">Compar Academy</h3>
+                    <p class="text-gray-400 max-w-2xl mx-auto">
+                        Gələcəyin texnologiyalarını öyrən, peşəkar developer ol. 
+                        Compar Academy ilə karyeranı qur!
+                    </p>
+                </div>
+                
+                <div class="border-t border-gray-800 pt-8">
+                    <p class="text-gray-400">
+                        © 2025 Compar Academy. Bütün hüquqlar qorunur.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+    <script>
+        // Event filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const eventCards = document.querySelectorAll('.event-card');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filter = this.dataset.filter;
+                    
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter events
+                    eventCards.forEach(card => {
+                        const cardType = card.dataset.type;
+                        
+                        if (filter === 'all' || cardType === filter) {
+                            card.style.display = 'block';
+                            card.classList.add('fade-in');
+                        } else {
+                            card.style.display = 'none';
+                            card.classList.remove('fade-in');
+                        }
+                    });
+                });
+            });
+            
+            // Registration button functionality
+            document.querySelectorAll('.btn-primary').forEach(button => {
+                if (button.textContent.includes('Qeydiyyatdan Keç')) {
+                    button.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        
+                        // Show registration modal or redirect
+                        const eventTitle = this.closest('.event-card').querySelector('h3').textContent;
+                        
+                        // Create modal
+                        const modal = document.createElement('div');
+                        modal.className = 'fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50';
+                        modal.innerHTML = `
+                            <div class="glassmorphic rounded-2xl p-8 max-w-md mx-4">
+                                <h3 class="text-2xl font-bold mb-4">Qeydiyyat</h3>
+                                <p class="text-gray-600 mb-6">"${eventTitle}" tədbirinə qeydiyyatdan keçmək üçün əlaqə saxlayın.</p>
+                                <div class="space-y-4">
+                                    <a href="elaqe.html" class="btn-primary w-full px-6 py-3 rounded-xl text-white font-semibold block text-center">
+                                        Əlaqə Saxla
+                                    </a>
+                                    <button class="w-full px-6 py-3 rounded-xl border border-gray-300 text-gray-700 font-semibold" onclick="this.closest('.fixed').remove()">
+                                        Bağla
+                                    </button>
+                                </div>
+                            </div>
+                        `;
+                        
+                        document.body.appendChild(modal);
+                        
+                        // Close modal when clicking outside
+                        modal.addEventListener('click', function(e) {
+                            if (e.target === modal) {
+                                modal.remove();
+                            }
+                        });
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

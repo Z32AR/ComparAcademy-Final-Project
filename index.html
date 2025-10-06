@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compar Academy - Proqramlaşdırma Kursları</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="glassmorphic-nav fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold gradient-text font-['Poppins']">
+                        Compar Academy
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="kurslar.html" class="text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Kurslar</a>
+                    <a href="tedbirler.html" class="text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Tedbirler</a>
+                    <a href="elaqe.html" class="text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Əlaqə</a>
+                    <a href="sertifikat.html" class="text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Sertifikat</a>
+                    
+                    <!-- Social Icons -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-icon text-gray-600 hover:text-pink-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon text-gray-600 hover:text-blue-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon text-gray-600 hover:text-blue-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-green-600 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 h-full w-64 glassmorphic z-40 md:hidden">
+            <div class="p-6 pt-20">
+                <a href="kurslar.html" class="block py-3 text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Kurslar</a>
+                <a href="tedbirler.html" class="block py-3 text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Tedbirler</a>
+                <a href="elaqe.html" class="block py-3 text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Əlaqə</a>
+                <a href="sertifikat.html" class="block py-3 text-gray-700 hover:text-green-600 transition-colors duration-300 font-medium">Sertifikat</a>
+                
+                <div class="mt-8 flex space-x-4">
+                    <a href="#" class="social-icon text-gray-600 hover:text-pink-600">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-icon text-gray-600 hover:text-blue-600">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="resources/hero-main.jpg" alt="Hero Background" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+        </div>
+        
+        <!-- Particles Canvas -->
+        <canvas id="particles-canvas" class="hero-particles absolute inset-0 z-10"></canvas>
+        
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        
+        <div class="hero-content max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-20">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 font-['Poppins'] gradient-text" style="-webkit-text-fill-color: white !important; color: white !important; background: none !important;">
+                Proqramlaşdırma öyrən, gələcəyini qur!
+            </h1>
+
+
+
+            <p class="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto reveal stagger-delay-1 opacity-90">
+                Fullstack proqramlaşdırma kurslarımızla texnologiya dünyasında öz yerini tut. 
+                Peşəkar müəllimlər, praktiki layihələr və iş garantisi ilə.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center reveal stagger-delay-2">
+                <a href="kurslar.html" class="btn-primary px-8 py-4 rounded-xl text-white font-semibold text-lg inline-flex items-center justify-center", style="color: black !important;">
+                    Başla
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                </a>
+                <button id="quiz-btn" class="glassmorphic px-8 py-4 rounded-xl text-white font-semibold text-lg hover:bg-white hover:bg-opacity-20 transition-all duration-300 inline-flex items-center justify-center border border-white border-opacity-30">
+                    Öz Yolunu Tap
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Overview Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text font-['Poppins']">
+                    Bizim Dərslərimiz
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Müasir texnologiyalarla təchiz olunmuş kurslarımız səni peşəkar developer etməyə hazırlayır.
+                </p>
+            </div>
+            
+            <div class="course-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- HTML Course -->
+                <div class="course-card glassmorphic rounded-2xl p-6 reveal stagger-delay-1">
+                    <div class="mb-4">
+                        <img src="resources/course-html.jpg" alt="HTML5" class="w-full h-48 object-cover rounded-xl">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">HTML5 Fundamentals</h3>
+                    <p class="text-gray-600 mb-4">Veb səhifələrin əsasını öyrən - struktur, semantika və müasir HTML5 texnologiyaları.</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-sm text-green-600 font-semibold">2 həftə</span>
+                        <span class="text-sm text-blue-600 font-semibold">Başlanğıc</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm">HTML5</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm">Semantics</span>
+                    </div>
+                </div>
+                
+                <!-- CSS Course -->
+                <div class="course-card glassmorphic rounded-2xl p-6 reveal stagger-delay-2">
+                    <div class="mb-4">
+                        <img src="resources/course-css.jpg" alt="CSS3" class="w-full h-48 object-cover rounded-xl">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">CSS3 Styling</h3>
+                    <p class="text-gray-600 mb-4">Veb dizaynın sirlərini kəşf et - animasiyalar, responsiv dizayn və müasir CSS.</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-sm text-green-600 font-semibold">3 həftə</span>
+                        <span class="text-sm text-blue-600 font-semibold">Orta</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm">CSS3</span>
+                        <span class="px-3 py-1 bg-pink-100 text-pink-800 rounded-full text-sm">Animations</span>
+                    </div>
+                </div>
+                
+                <!-- JavaScript Course -->
+                <div class="course-card glassmorphic rounded-2xl p-6 reveal stagger-delay-3">
+                    <div class="mb-4">
+                        <img src="resources/course-js.jpg" alt="JavaScript" class="w-full h-48 object-cover rounded-xl">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">JavaScript Programming</h3>
+                    <p class="text-gray-600 mb-4">Proqramlaşdırma dünyasına addım at - interaktiv veb səhifələr yarat.</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-sm text-green-600 font-semibold">4 həftə</span>
+                        <span class="text-sm text-orange-600 font-semibold">İrəli</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm">JavaScript</span>
+                        <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm">ES6+</span>
+                    </div>
+                </div>
+                
+                <!-- React Course -->
+                <div class="course-card glassmorphic rounded-2xl p-6 reveal stagger-delay-4">
+                    <div class="mb-4">
+                        <img src="resources/course-react.jpg" alt="React" class="w-full h-48 object-cover rounded-xl">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">React Development</h3>
+                    <p class="text-gray-600 mb-4">Müasir frontend framework'ü öyrən - komponentlər, state management və SPA.</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-sm text-green-600 font-semibold">4 həftə</span>
+                        <span class="text-sm text-red-600 font-semibold">Peşəkar</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-cyan-100 text-cyan-800 rounded-full text-sm">React</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm">Hooks</span>
+                    </div>
+                </div>
+                
+                <!-- Node.js Course -->
+                <div class="course-card glassmorphic rounded-2xl p-6 reveal stagger-delay-5">
+                    <div class="mb-4">
+                        <img src="resources/course-node.jpg" alt="Node.js" class="w-full h-48 object-cover rounded-xl">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">Node.js Backend</h3>
+                    <p class="text-gray-600 mb-4">Server-side proqramlaşdırma - RESTful APIs, Express.js və database əlaqələri.</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-sm text-green-600 font-semibold">3 həftə</span>
+                        <span class="text-sm text-red-600 font-semibold">Peşəkar</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm">Node.js</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-800 rounded-full text-sm">Express</span>
+                    </div>
+                </div>
+                
+                <!-- Database Course -->
+                <div class="course-card glassmorphic rounded-2xl p-6 reveal stagger-delay-6">
+                    <div class="mb-4">
+                        <img src="resources/course-database.jpg" alt="Database" class="w-full h-48 object-cover rounded-xl">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">Database Design</h3>
+                    <p class="text-gray-600 mb-4">Məlumat bazası idarəçiliyi - SQL, NoSQL və database arxitekturası.</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-sm text-green-600 font-semibold">2 həftə</span>
+                        <span class="text-sm text-orange-600 font-semibold">İrəli</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm">MongoDB</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm">SQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-50 to-blue-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text font-['Poppins']">
+                    Müəllimlərimiz
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Peşəkar və təcrübəli müəllimlərimiz səni proqramlaşdırma dünyasında əsl peşəkar edəcək.
+                </p>
+            </div>
+            
+            <div class="teacher-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Teacher 1 -->
+                <div class="teacher-card glassmorphic rounded-2xl p-6 text-center reveal stagger-delay-1">
+                    <div class="mb-4">
+                        <img src="resources/teacher-1-new.jpg" alt="Rəşid Məmmədov" class="w-32 h-32 rounded-full mx-auto object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Rəşid Məmmədov</h3>
+                    <p class="text-green-600 font-semibold mb-3">Senior Frontend Developer</p>
+                    <p class="text-gray-600 text-sm mb-4">8+ il təcrübə. React, Vue.js və Angular mütəxəssisi. Beynəlxalq şirkətlərdə çalışmışdır.</p>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">React</span>
+                        <span class="px-2 py-1 bg-blue-100 text-blue-800 rounded text-xs">Vue.js</span>
+                        <span class="px-2 py-1 bg-yellow-100 text-yellow-800 rounded text-xs">JavaScript</span>
+                    </div>
+                </div>
+                
+                <!-- Teacher 2 -->
+                <div class="teacher-card glassmorphic rounded-2xl p-6 text-center reveal stagger-delay-2">
+                    <div class="mb-4">
+                        <img src="resources/teacher-2-new.jpg" alt="Nigar Həsənova" class="w-32 h-32 rounded-full mx-auto object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Nigar Həsənova</h3>
+                    <p class="text-blue-600 font-semibold mb-3">Backend Architect</p>
+                    <p class="text-gray-600 text-sm mb-4">10+ il təcrübə. Node.js, Python və database dizaynı üzrə mütəxəssis.</p>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">Node.js</span>
+                        <span class="px-2 py-1 bg-purple-100 text-purple-800 rounded text-xs">Python</span>
+                        <span class="px-2 py-1 bg-gray-100 text-gray-800 rounded text-xs">MongoDB</span>
+                    </div>
+                </div>
+                
+                <!-- Teacher 3 -->
+                <div class="teacher-card glassmorphic rounded-2xl p-6 text-center reveal stagger-delay-3">
+                    <div class="mb-4">
+                        <img src="resources/teacher-3-new.jpg" alt="Elçin Əliyev" class="w-32 h-32 rounded-full mx-auto object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Elçin Əliyev</h3>
+                    <p class="text-purple-600 font-semibold mb-3">Fullstack Developer</p>
+                    <p class="text-gray-600 text-sm mb-4">6+ il təcrübə. MERN stack və mobil tətbiqlər üzrə mütəxəssis.</p>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="px-2 py-1 bg-cyan-100 text-cyan-800 rounded text-xs">React</span>
+                        <span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">Node.js</span>
+                        <span class="px-2 py-1 bg-blue-100 text-blue-800 rounded text-xs">React Native</span>
+                    </div>
+                </div>
+                
+                <!-- Teacher 4 -->
+                <div class="teacher-card glassmorphic rounded-2xl p-6 text-center reveal stagger-delay-4">
+                    <div class="mb-4">
+                        <img src="resources/teacher-4.jpg" alt="Aynur Qasımova" class="w-32 h-32 rounded-full mx-auto object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Aynur Qasımova</h3>
+                    <p class="text-pink-600 font-semibold mb-3">UI/UX Designer & Developer</p>
+                    <p class="text-gray-600 text-sm mb-4">7+ il təcrübə. Dizayn və frontend development üzrə mütəxəssis.</p>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="px-2 py-1 bg-pink-100 text-pink-800 rounded text-xs">Figma</span>
+                        <span class="px-2 py-1 bg-purple-100 text-purple-800 rounded text-xs">CSS3</span>
+                        <span class="px-2 py-1 bg-yellow-100 text-yellow-800 rounded text-xs">Animation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Success Stories -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text font-['Poppins']">
+                    Tələbə Uğurları
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Bizim tələbələrimiz dünya şirkətlərində çalışır və öz layihələrini qururlar.
+                </p>
+            </div>
+            
+            <div class="carousel-container reveal">
+                <div class="carousel-track" id="testimonial-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card glassmorphic rounded-2xl p-8">
+                        <div class="flex flex-col md:flex-row items-center gap-8">
+                            <div class="flex-shrink-0">
+                                <img src="resources/student-1.jpg" alt="Tural Rəhimli" class="w-32 h-32 rounded-full object-cover">
+                            </div>
+                            <div class="flex-1 text-center md:text-left">
+                                <blockquote class="text-lg text-gray-700 mb-4 italic">
+                                    "Compar Academy mənim həyatımı dəyişdi. 6 ay ərzində sıfır biliklərdən başlayaraq Google şirkətində developer olaraq işə başladım."
+                                </blockquote>
+                                <div class="flex items-center justify-center md:justify-start gap-4">
+                                    <div>
+                                        <h4 class="font-bold text-gray-800">Tural Rəhimli</h4>
+                                        <p class="text-green-600 font-semibold">Frontend Developer at Google</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <p class="text-sm text-gray-500">2023 məzunu</p>
+                                        <p class="text-sm text-gray-500">Əmək haqqı: $120,000/yıl</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card glassmorphic rounded-2xl p-8">
+                        <div class="flex flex-col md:flex-row items-center gap-8">
+                            <div class="flex-shrink-0">
+                                <img src="resources/student-2.jpg" alt="Günay İsmayılova" class="w-32 h-32 rounded-full object-cover">
+                            </div>
+                            <div class="flex-1 text-center md:text-left">
+                                <blockquote class="text-lg text-gray-700 mb-4 italic">
+                                    "Backend kursunu bitirdikdən sonra öz startup'ımı qurdum. İndi 10 nəfərlik komandam var və beynəlxalq layihələr həyata keçiririk."
+                                </blockquote>
+                                <div class="flex items-center justify-center md:justify-start gap-4">
+                                    <div>
+                                        <h4 class="font-bold text-gray-800">Günay İsmayılova</h4>
+                                        <p class="text-blue-600 font-semibold">Founder & CTO at TechFlow</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <p class="text-sm text-gray-500">2022 məzunu</p>
+                                        <p class="text-sm text-gray-500">Şirkət dəyəri: $2M</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card glassmorphic rounded-2xl p-8">
+                        <div class="flex flex-col md:flex-row items-center gap-8">
+                            <div class="flex-shrink-0">
+                                <img src="resources/student-3.jpg" alt="Rüfət Quliyev" class="w-32 h-32 rounded-full object-cover">
+                            </div>
+                            <div class="flex-1 text-center md:text-left">
+                                <blockquote class="text-lg text-gray-700 mb-4 italic">
+                                    "Fullstack kursu mənə həm frontend, həm də backend bacarıqları qazandırdı. İndi Netflix komandasında çalışıram."
+                                </blockquote>
+                                <div class="flex items-center justify-center md:justify-start gap-4">
+                                    <div>
+                                        <h4 class="font-bold text-gray-800">Rüfət Quliyev</h4>
+                                        <p class="text-purple-600 font-semibold">Fullstack Developer at Netflix</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <p class="text-sm text-gray-500">2023 məzunu</p>
+                                        <p class="text-sm text-gray-500">Əmək haqqı: $150,000/yıl</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-dots">
+                    <div class="carousel-dot active" data-slide="0"></div>
+                    <div class="carousel-dot" data-slide="1"></div>
+                    <div class="carousel-dot" data-slide="2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Environment Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <h2 class="text-4xl font-bold mb-6 gradient-text font-['Poppins']">
+                        Müasir Tədris Mühiti
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Sizi real texnologiya mühitinə hazırlayan müasir avadanlıqlar və 
+                        peşəkar şəraitlə təchiz olunmuş tədris otaqlarımızda öyrənin.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="text-gray-700">Ən müasir kompüterlər və avadanlıqlar</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="text-gray-700">24/7 açıq laboratoriyalar</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="text-gray-700">Real dünya layihələri üçün mühit</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="text-gray-700">Mentor dəstəyi və karyera məsləhəti</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reveal stagger-delay-1">
+                    <div class="relative">
+                        <img src="resources/tech-workspace.jpg" alt="Modern Learning Environment" class="w-full h-96 object-cover rounded-2xl shadow-2xl">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent rounded-2xl"></div>
+                        <div class="absolute bottom-6 left-6 text-white">
+                            <h3 class="text-xl font-bold mb-2">Real Texnologiya Mühitində Öyrənin</h3>
+                            <p class="text-sm opacity-90">Startup və korporativ mühit təcrübəsi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-50 to-green-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text font-['Poppins']">
+                    Əməkdaş Şirkətlər
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Dünya şirkətləri ilə əməkdaşlıq edərək tələbələrimizə iş imkanları yaradırıq.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 items-center reveal">
+                <div class="glassmorphic rounded-xl p-6 text-center hover:bg-white hover:bg-opacity-40 transition-all duration-300">
+                    <div class="text-3xl font-bold text-gray-700 mb-2">Google</div>
+                    <p class="text-sm text-gray-600">Tech Partner</p>
+                </div>
+                <div class="glassmorphic rounded-xl p-6 text-center hover:bg-white hover:bg-opacity-40 transition-all duration-300">
+                    <div class="text-3xl font-bold text-gray-700 mb-2">Microsoft</div>
+                    <p class="text-sm text-gray-600">Cloud Partner</p>
+                </div>
+                <div class="glassmorphic rounded-xl p-6 text-center hover:bg-white hover:bg-opacity-40 transition-all duration-300">
+                    <div class="text-3xl font-bold text-gray-700 mb-2">Netflix</div>
+                    <p class="text-sm text-gray-600">Hiring Partner</p>
+                </div>
+                <div class="glassmorphic rounded-xl p-6 text-center hover:bg-white hover:bg-opacity-40 transition-all duration-300">
+                    <div class="text-3xl font-bold text-gray-700 mb-2">Amazon</div>
+                    <p class="text-sm text-gray-600">Tech Partner</p>
+                </div>
+                <div class="glassmorphic rounded-xl p-6 text-center hover:bg-white hover:bg-opacity-40 transition-all duration-300">
+                    <div class="text-3xl font-bold text-gray-700 mb-2">Spotify</div>
+                    <p class="text-sm text-gray-600">Innovation Partner</p>
+                </div>
+                <div class="glassmorphic rounded-xl p-6 text-center hover:bg-white hover:bg-opacity-40 transition-all duration-300">
+                    <div class="text-3xl font-bold text-gray-700 mb-2">Uber</div>
+                    <p class="text-sm text-gray-600">Mobility Partner</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="mb-8">
+                    <h3 class="text-2xl font-bold mb-4 gradient-text font-['Poppins']">Compar Academy</h3>
+                    <p class="text-gray-400 max-w-2xl mx-auto">
+                        Gələcəyin texnologiyalarını öyrən, peşəkar developer ol. 
+                        Compar Academy ilə karyeranı qur!
+                    </p>
+                </div>
+                
+                <div class="border-t border-gray-800 pt-8">
+                    <p class="text-gray-400">
+                        © 2025 Compar Academy. Bütün hüquqlar qorunur.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
